@@ -1,0 +1,19 @@
+{
+  "slug": "replace-with-unique-id",
+  "category": "互联网与人工智能",
+  "type": "出国",
+  "institution": "填写实际学校或机构",
+  "title": "填写作者自拟标题",
+  "date": "2026-12-23",
+  "summary": "填写真实经历的简短摘要",
+  "author": {
+    "name": "匿名",
+    "grade": "填写入学年级",
+    "college": "填写学院",
+    "major": "填写专业方向",
+    "contact": "无"
+  },
+  "body": [
+    {"heading": "个人背景", "paragraphs": ["填写作者本人确认公开的正文。"]}
+  ]
+}
